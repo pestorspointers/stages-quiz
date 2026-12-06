@@ -6,7 +6,8 @@ import { Typography, Box, CircularProgress, Button } from "@mui/material";
 import vslData from "../data/vslData";
 import { track, redirectToOffer } from "../lib/analytics";
 
-const OFFER_URL = "https://www.pestorspointers.com/course-offerings-page";
+// Where people land when the quiz ends: the home page of the main site.
+const OFFER_URL = "https://www.pestorspointers.com/";
 
 export default function Result({ userValue }) {
   const [videoUrl, setVideoUrl] = useState(null);

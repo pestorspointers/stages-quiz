@@ -2,7 +2,8 @@ import React, { useEffect, useState } from "react";
 import { Card, CardContent, Link, Typography, Container } from "@mui/material";
 import { redirectToOffer } from "../lib/analytics";
 
-const OFFER_URL = "https://www.pestorspointers.com/course-offerings-page";
+// Where people land when the quiz ends: the home page of the main site.
+const OFFER_URL = "https://www.pestorspointers.com/";
 
 function RedirectComponent() {
   const [countdown, setCountdown] = useState(10);
@@ -39,7 +40,7 @@ function RedirectComponent() {
           <Typography variant="body1" sx={{ mb: 3 }}>
             If interested in learning more, please checkout{" "}
             <Link
-              href="https://www.pestorspointers.com/course-offerings-page"
+              href={OFFER_URL}
               target="_blank"
               rel="noopener noreferrer"
               underline="hover"

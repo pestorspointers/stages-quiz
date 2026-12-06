@@ -7,7 +7,7 @@ import vslData from "../data/vslData";
 import { track, redirectToOffer } from "../lib/analytics";
 
 // Where people land when the quiz ends: the home page of the main site.
-const OFFER_URL = "https://www.pestorspointers.com/";
+const OFFER_URL = "https://www.pestorspointers.com/courses";
 
 export default function Result({ userValue }) {
   const [videoUrl, setVideoUrl] = useState(null);

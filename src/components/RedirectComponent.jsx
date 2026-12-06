@@ -3,7 +3,7 @@ import { Card, CardContent, Link, Typography, Container } from "@mui/material";
 import { redirectToOffer } from "../lib/analytics";
 
 // Where people land when the quiz ends: the home page of the main site.
-const OFFER_URL = "https://www.pestorspointers.com/";
+const OFFER_URL = "https://www.pestorspointers.com/courses";
 
 function RedirectComponent() {
   const [countdown, setCountdown] = useState(10);
